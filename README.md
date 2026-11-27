@@ -6,9 +6,7 @@ Services: landing pages, logo + social media kits, short video editing, 3D logo 
 
 ## Live site
 
-https://<github-username>.github.io/portfolio/
-
-(Username is filled in once the repo is created — see the live URL in the deployment report.)
+https://bilalfaisalbf1-png.github.io/portfolio/
 
 ## Projects
 
