@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bilal Faisal — UI/UX + Frontend Developer</title>
+<meta name="description" content="Bilal Faisal, UI/UX and frontend developer and CS student from Khyber Pakhtunkhwa, Pakistan. Landing pages, branding, short video editing and 3D logo intros.">
+<style>
+  :root{--ink:#14201f;--muted:#5b6f6e;--teal:#0e7c7b;--teal-dark:#0a5e5d;--mint:#e6f4f3;--gold:#f2b705;--soft:#f7faf9;--line:#e3eceb;--white:#fff}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px;flex-wrap:wrap}
+  .logo{font-size:22px;font-weight:800;color:var(--teal)}
+  .nav nav{display:flex;gap:22px;font-size:15px;color:var(--muted);flex-wrap:wrap}
+  .nav nav a:hover{color:var(--teal)}
+  .btn{display:inline-block;background:var(--teal);color:#fff;padding:12px 22px;border-radius:10px;font-weight:700;border:0;cursor:pointer;font-size:15px}
+  .btn:hover{background:var(--teal-dark)}
+  .hero{background:linear-gradient(135deg,var(--mint),#fff);padding:72px 0 56px}
+  .eyebrow{display:inline-block;background:#fff;border:1px solid #cfe6e4;color:var(--teal);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;margin-bottom:16px}
+  h1{font-size:46px;line-height:1.1;letter-spacing:-.5px}
+  h1 em{color:var(--teal);font-style:normal}
+  .lead{font-size:18px;color:var(--muted);margin:18px 0 24px;max-width:620px}
+  .tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .tag{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+  section{padding:56px 0}
+  h2{font-size:30px;letter-spacing:-.5px;margin-bottom:8px}
+  .sub{color:var(--muted);margin-bottom:28px;max-width:640px}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .grid3{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .card{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}
+  .card h3{margin:0 0 8px;font-size:20px}
+  .card p{color:var(--muted);font-size:15px}
+  .card .meta{font-size:13px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.4px;margin-bottom:8px}
+  .case{margin:14px 0;padding:14px;background:var(--soft);border-radius:12px;font-size:15px}
+  .case b{display:block;margin-bottom:2px}
+  .card .btn{margin-top:8px}
+  .service .icon{font-size:28px}
+  .service h3{margin:12px 0 6px;font-size:18px}
+  .hire{background:var(--teal);color:#fff;border-radius:20px;padding:40px;text-align:center}
+  .hire h2{font-size:30px;margin-bottom:10px}
+  .hire p{opacity:.92;margin-bottom:20px;max-width:560px;margin-left:auto;margin-right:auto}
+  .hire .btn{background:#fff;color:var(--teal)}
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  @media(max-width:820px){
+    h1{font-size:34px}
+    .grid,.grid3{grid-template-columns:1fr}
+    .nav nav{display:none}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">Bilal Faisal</a>
+    <nav>
+      <a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#hire">Hire me</a>
+    </nav>
+    <a class="btn" href="#hire">Hire me</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">UI/UX + Frontend Developer · Khyber Pakhtunkhwa, Pakistan</span>
+    <h1>Hi, I'm <em>Bilal Faisal</em>.<br>I design and build clean, fast websites that turn visitors into customers.</h1>
+    <p class="lead">I'm a computer science student from Khyber Pakhtunkhwa, Pakistan, working as a freelance UI/UX and frontend developer. I make landing pages, branding kits, short videos and 3D logo intros — practical, original work, delivered on time.</p>
+    <a class="btn" href="#work">See my work ↓</a>
+    <div class="tags">
+      <span class="tag">Landing pages</span>
+      <span class="tag">Logo + social media kits</span>
+      <span class="tag">Short video editing</span>
+      <span class="tag">3D logo intros</span>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="sub">Concept projects built from realistic client briefs — original design and copy, no copied templates.</p>
+    <div class="grid">
+      <article class="card">
+        <p class="meta">Landing page · HTML / CSS / JS</p>
+        <h3>SmileCare Dental Studio — Dental Clinic Landing Page</h3>
+        <div class="case">
+          <b>Problem:</b> A dental clinic in Gulberg, Lahore had no website, so patients kept calling with the same questions and many never booked.<br>
+          <b>Solution:</b> A single-page landing page with a 60-second booking form, clear services and starting prices, a 3-step visit guide, and an honest FAQ.<br>
+          <b>Result:</b> The page answers prices, pain, timings and payment up front, so bookings arrive with the service and day already chosen.
+        </div>
+        <a class="btn" href="Landing-Pages/Dental-Clinic/index.html">Live Demo →</a>
+        <p style="margin-top:12px;font-size:14px"><a href="Landing-Pages/Dental-Clinic/case-study.md" style="color:var(--teal);font-weight:700">Read the case study →</a></p>
+      </article>
+      <article class="card">
+        <p class="meta">Portfolio · In progress</p>
+        <h3>More sample projects coming soon</h3>
+        <p>I'm building the rest of this portfolio now: a second landing page, two branding sets, two edited short videos, and a 3D logo animation. Each one will appear here with its own live demo and case study as soon as it's ready.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="background:var(--soft)">
+  <div class="wrap">
+    <h2>What I do</h2>
+    <p class="sub">Four services, one goal: work that looks professional and helps a small business get customers.</p>
+    <div class="grid3">
+      <div class="card service"><div class="icon">🌐</div><h3>Landing pages</h3><p>Fast, mobile-friendly pages in HTML, CSS, JS or React + Tailwind, built to turn visitors into enquiries.</p></div>
+      <div class="card service"><div class="icon">🎨</div><h3>Logo + social media kit</h3><p>Original logos and matching social posts, stories and banners, designed in Canva.</p></div>
+      <div class="card service"><div class="icon">🎬</div><h3>Short video editing</h3><p>Reels and Shorts with captions, clean cuts and pacing that holds attention.</p></div>
+      <div class="card service"><div class="icon">🧊</div><h3>3D logo intro</h3><p>Short 3D logo animations in Blender for videos, ads and channel intros.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p class="sub">I'm Bilal Faisal, a computer science student based in Khyber Pakhtunkhwa, Pakistan. I care about the details most people skip: readable type, honest prices on the page, forms that take a minute, and pages that load fast on a phone. I work in English and Urdu, and I keep every project original — no copied templates, no copyrighted assets. When I take on a job, I show the work before I ask for the next step.</p>
+  </div>
+</section>
+
+<section id="hire">
+  <div class="wrap">
+    <div class="hire">
+      <h2>Hire me</h2>
+      <p>Need a landing page, a logo and social kit, an edited short, or a 3D logo intro? I'm available for freelance projects and I reply with a clear plan, price and delivery time before we start.</p>
+      <a class="btn" href="#work">See the work first ↑</a>
+      <p style="margin-top:16px;font-size:14px;opacity:.85">Enquiries via my freelance profiles — Fiverr and Upwork.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>Bilal Faisal</strong><br>UI/UX + Frontend Developer · Khyber Pakhtunkhwa, Pakistan</div>
+    <div>Concept Project / Sample Work — all projects on this site are sample work built from fictional briefs, with original design and copy.</div>
+  </div>
+</footer>
+</body>
+</html>
